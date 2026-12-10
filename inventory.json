@@ -1,7 +1,7 @@
 {
   "dealership": "Glacier Honda",
-  "generated_at": "2026-12-10T04:33:48",
-  "vehicle_count": 178,
+  "generated_at": "2026-12-10T04:36:52",
+  "vehicle_count": 182,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1579,6 +1579,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Honda Passport TrailSport AWDin Castlegar",
+      "vin": "5FNYF9H59TB508690",
+      "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/new/f51b12c6bc31.html",
+      "year": 2026,
+      "make": "Honda",
+      "model": "Passport",
+      "condition": "new",
+      "price": 59640.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Honda Pilot Basein Castlegar",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/new/2e7008171ce7.html",
       "year": 2026,
@@ -1766,6 +1777,24 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Honda CR-V Hybrid Touring AWDin Castlegar",
+      "vin": "2HKRS6H90VH209305",
+      "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/new/4f457f2f02a4.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new"
+    },
+    {
+      "name": "New 2027 Honda CR-V Hybrid Touring AWDin Castlegar",
+      "vin": "2HKRS6H95VH205444",
+      "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/new/41727a2ae461.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "CR-V",
+      "condition": "new"
+    },
+    {
       "name": "New 2027 Honda Civic Hybrid Sport Touring CVTin Castlegar",
       "vin": "2HGFE4F96VH000064",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/new/5a0986e75730.html",
@@ -1837,6 +1866,17 @@
       "make": "Honda",
       "model": "HR-V",
       "condition": "new"
+    },
+    {
+      "name": "New 2027 Honda Passport TrailSport Touring Blackout AWDin Castlegar",
+      "vin": "5FNYF9H86VB500639",
+      "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/new/308845737c94.html",
+      "year": 2027,
+      "make": "Honda",
+      "model": "Passport TrailSport Touring Blackout AWDin Castlegar",
+      "condition": "new",
+      "price": 66340.0,
+      "price_currency": "CAD"
     }
   ]
 }
