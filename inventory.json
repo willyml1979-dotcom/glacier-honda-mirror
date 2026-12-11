@@ -1,7 +1,7 @@
 {
   "dealership": "Glacier Honda",
-  "generated_at": "2026-12-10T04:36:52",
-  "vehicle_count": 182,
+  "generated_at": "2026-12-11T01:30:29",
+  "vehicle_count": 180,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -26,7 +26,7 @@
       "vin": "1GC4KZEY3JF159639",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/6dd9dbe0679a.html",
       "condition": "used",
-      "price": 61694.0,
+      "price": 61459.0,
       "price_currency": "CAD"
     },
     {
@@ -74,7 +74,7 @@
       "vin": "2T3RWRFV6LW079543",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/8a8e628067ad.html",
       "condition": "used",
-      "price": 33242.0,
+      "price": 32651.0,
       "price_currency": "CAD"
     },
     {
@@ -82,7 +82,7 @@
       "vin": "1GCPYFED0NZ225897",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/6065f8e7075d.html",
       "condition": "used",
-      "price": 44669.0,
+      "price": 43891.0,
       "price_currency": "CAD"
     },
     {
@@ -90,7 +90,7 @@
       "vin": "1FTEW1E84NFA82876",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/9ceb2aedd4e3.html",
       "condition": "used",
-      "price": 50698.0,
+      "price": 49694.0,
       "price_currency": "CAD"
     },
     {
@@ -99,14 +99,6 @@
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/ac50f5e56ce2.html",
       "condition": "used",
       "price": 28592.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Honda Civic 2022 for salein Castlegar",
-      "vin": "19XFL1H81NE400049",
-      "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/99d16367fabf.html",
-      "condition": "used",
-      "price": 31392.0,
       "price_currency": "CAD"
     },
     {
@@ -122,7 +114,7 @@
       "vin": "3C63R3HL6NG238819",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/233cfa432e9a.html",
       "condition": "used",
-      "price": 57694.0,
+      "price": 55635.0,
       "price_currency": "CAD"
     },
     {
@@ -138,7 +130,7 @@
       "vin": "5J8YE1H04RL800697",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/ee437178b1b7.html",
       "condition": "used",
-      "price": 50457.0,
+      "price": 50337.0,
       "price_currency": "CAD"
     },
     {
@@ -186,7 +178,7 @@
       "vin": "1C4SDJCT1TC168306",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/633d4018401d.html",
       "condition": "used",
-      "price": 60194.0,
+      "price": 56954.0,
       "price_currency": "CAD"
     },
     {
@@ -317,14 +309,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Chevrolet Silverado 3500HD LTin Castlegar",
+      "name": "2018 Chevrolet Silverado 3500HD 4WD Crew Cab LTin Castlegar",
       "vin": "1GC4KZEY3JF159639",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/0e8cc96a5530.html",
       "year": 2018,
       "make": "Chevrolet",
       "model": "Silverado 3500HD",
       "condition": "used",
-      "price": 61694.0,
+      "price": 61459.0,
       "price_currency": "CAD"
     },
     {
@@ -379,7 +371,7 @@
       "make": "Ford",
       "model": "Super Duty",
       "condition": "used",
-      "price": 90697.0,
+      "price": 90605.0,
       "price_currency": "CAD"
     },
     {
@@ -416,14 +408,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Toyota RAV4 Hybrid XSEin Castlegar",
+      "name": "2020 Toyota RAV4 Hybrid XSE AWDin Castlegar",
       "vin": "2T3RWRFV6LW079543",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/3e04f2871aab.html",
       "year": 2020,
       "make": "Toyota",
       "model": "RAV4 Hybrid",
       "condition": "used",
-      "price": 33242.0,
+      "price": 32651.0,
       "price_currency": "CAD"
     },
     {
@@ -449,14 +441,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Chevrolet Silverado 1500 Lt Trail Bossin Castlegar",
+      "name": "2022 Chevrolet Silverado 1500 Trail Bossin Castlegar",
       "vin": "1GCPYFED0NZ225897",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/a9d36b242bf7.html",
       "year": 2022,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 44669.0,
+      "price": 43891.0,
       "price_currency": "CAD"
     },
     {
@@ -471,14 +463,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-150 Tremorin Castlegar",
+      "name": "2022 Ford F-150 XL 4WD SuperCrew 5.5' Boxin Castlegar",
       "vin": "1FTEW1E84NFA82876",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/bcdbe74baf0a.html",
       "year": 2022,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 50698.0,
+      "price": 49694.0,
       "price_currency": "CAD"
     },
     {
@@ -512,17 +504,6 @@
       "model": "Super Duty",
       "condition": "new",
       "price": 60186.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Honda Civic Sport Touring Hatchbackin Castlegar",
-      "vin": "19XFL1H81NE400049",
-      "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/c76403afada5.html",
-      "year": 2022,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 31392.0,
       "price_currency": "CAD"
     },
     {
@@ -642,7 +623,7 @@
       "make": "Acura",
       "model": "MDX",
       "condition": "used",
-      "price": 50457.0,
+      "price": 50337.0,
       "price_currency": "CAD"
     },
     {
@@ -675,7 +656,7 @@
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 62694.0,
+      "price": 62036.0,
       "price_currency": "CAD"
     },
     {
@@ -701,14 +682,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Subaru WRX Basein Castlegar",
+      "name": "2024 Subaru WRX Manualin Castlegar",
       "vin": "JF1VBAB65R9813338",
       "url": "https://willyml1979-dotcom.github.io/glacier-honda-mirror/used/fd403d72864f.html",
       "year": 2024,
       "make": "Subaru",
       "model": "WRX",
       "condition": "used",
-      "price": 35742.0,
+      "price": 35685.0,
       "price_currency": "CAD"
     },
     {
